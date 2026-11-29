@@ -458,28 +458,6 @@
       "photo": "https://m.media-amazon.com/images/I/71WraSrv79L._SL1500_.jpg"
     },
     {
-      "name": "Ditch light kit for 2016–2023 Tacoma",
-      "category": "Truck",
-      "price": "$161.49+",
-      "sort": 161.49,
-      "buy": [
-        {
-          "label": "Overland Kitted",
-          "url": "https://overlandkitted.com/products/low-profile-ditch-light-brackets-kit-for-2016-2023-toyota-tacoma"
-        }
-      ],
-      "used": {
-        "text": "Used is fine"
-      },
-      "notes": "Pick the options with 2 LED pods, the wiring harness, and the OEM-style switch (it fits a blank switch slot in the dash).",
-      "photo": "https://overlandkitted.com/cdn/shop/files/TacomaDitchLights.png",
-      "sale": {
-        "text": "On sale, regular $189.99",
-        "until": "2026-11-30",
-        "deal": true
-      }
-    },
-    {
       "name": "Garmin CIRQA smart band",
       "category": "Health",
       "price": "$199.99",
