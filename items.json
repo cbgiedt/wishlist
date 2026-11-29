@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-28",
   "items": [
     {
       "name": "Morakniv Companion fixed-blade knife",
@@ -504,6 +504,26 @@
       "name": "Sneakers",
       "category": "Style",
       "deciding": true
+    },
+    {
+      "name": "Hourleey pressure washer hose, 50 ft",
+      "category": "Garage",
+      "price": "$28.49",
+      "sort": 28.49,
+      "buy": [
+        {
+          "label": "Amazon",
+          "url": "https://www.amazon.com/dp/B0DSF7DJ54"
+        }
+      ],
+      "sale": {
+        "text": "Cyber Monday deal: $28.49 (was $35.99)",
+        "until": "2026-12-01",
+        "deal": true,
+        "hideEnd": true
+      },
+      "notes": "50 ft, 3600 PSI, 1/4\" quick connect.",
+      "photo": "https://m.media-amazon.com/images/I/81RDtKVQhlL._AC_SL1500_.jpg"
     }
   ]
 }
