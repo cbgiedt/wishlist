@@ -502,6 +502,26 @@
       },
       "notes": "50 ft, 3600 PSI, 1/4\" quick connect.",
       "photo": "https://m.media-amazon.com/images/I/81RDtKVQhlL._AC_SL1500_.jpg"
+    },
+    {
+      "name": "Braun Series 9 replacement shaver head (92B, black)",
+      "category": "Personal care",
+      "price": "$23.99",
+      "sort": 23.99,
+      "buy": [
+        {
+          "label": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HHRTFP8M"
+        }
+      ],
+      "sale": {
+        "text": "Cyber Monday deal: $23.99 (was $29.99)",
+        "until": "2026-12-01",
+        "deal": true,
+        "hideEnd": true
+      },
+      "notes": "For my Braun Series 9 shaver. This listing is the compatible 92B black foil and cutter, 1 pack.",
+      "photo": "https://m.media-amazon.com/images/I/71LhXY+CDfL._SL1254_.jpg"
     }
   ]
 }
