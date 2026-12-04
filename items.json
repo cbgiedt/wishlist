@@ -537,6 +537,21 @@
       "size": "White",
       "notes": "Plugs into the bottom of an original Wii Remote. Prodico brand.",
       "photo": "https://m.media-amazon.com/images/I/51bhnwlxvnL._AC_SL1500_.jpg"
+    },
+    {
+      "name": "Wii Remote 4-port charging station with 4 rechargeable batteries",
+      "category": "Gaming",
+      "price": "$19.99",
+      "sort": 19.99,
+      "buy": [
+        {
+          "label": "Amazon",
+          "url": "https://www.amazon.com/dp/B07ZCM2BN4"
+        }
+      ],
+      "size": "White",
+      "notes": "Four 2800mAh battery packs replace the AAs in Wii Remotes. NATNO brand. Remotes not included.",
+      "photo": "https://m.media-amazon.com/images/I/61U7DOukmXL._AC_SL1500_.jpg"
     }
   ]
 }
