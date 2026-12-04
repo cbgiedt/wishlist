@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-03",
   "items": [
     {
       "name": "Morakniv Companion fixed-blade knife",
@@ -522,6 +522,21 @@
       },
       "notes": "For my Braun Series 9 shaver. This listing is the compatible 92B black foil and cutter, 1 pack.",
       "photo": "https://m.media-amazon.com/images/I/71LhXY+CDfL._SL1254_.jpg"
+    },
+    {
+      "name": "Wii Motion Plus adapter (2-pack)",
+      "category": "Gaming",
+      "price": "$19.99",
+      "sort": 19.99,
+      "buy": [
+        {
+          "label": "Amazon",
+          "url": "https://www.amazon.com/dp/B0855CVV83"
+        }
+      ],
+      "size": "White",
+      "notes": "Plugs into the bottom of an original Wii Remote. Prodico brand.",
+      "photo": "https://m.media-amazon.com/images/I/51bhnwlxvnL._AC_SL1500_.jpg"
     }
   ]
 }
