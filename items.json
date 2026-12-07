@@ -299,22 +299,6 @@
       "photo": "https://lscoglobal.scene7.com/is/image/lscoglobal/MB_29037-0147_GLO_CM_DA"
     },
     {
-      "name": "Uniqlo Straight Sweatpants (open hem)",
-      "category": "Clothes",
-      "price": "$49.90 each",
-      "sort": 49.9,
-      "size": "M (listed in women's sizes, about a men's S)",
-      "buy": [
-        {
-          "label": "Uniqlo",
-          "url": "https://www.uniqlo.com/us/en/products/E483285-000/00"
-        }
-      ],
-      "inPerson": "Uniqlo",
-      "notes": "One pair each: gray, black, dark brown. Get this open-hem version, not the men's sweatpants with the ankle cuff.",
-      "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/483285/item/usgoods_39_483285_3x4.jpg"
-    },
-    {
       "name": "Uniqlo Souffle Yarn Half-Zip Sweater",
       "category": "Clothes",
       "price": "$49.90",
@@ -475,7 +459,7 @@
       "buy": [
         {
           "label": "Uniqlo",
-          "url": "https://www.uniqlo.com/us/en/products/E471809-000/00"
+          "url": "https://www.uniqlo.com/us/en/products/E471809-000/00?colorDisplayCode=03"
         }
       ],
       "inPerson": "Uniqlo",
@@ -484,8 +468,8 @@
         "until": "2026-12-10",
         "deal": true
       },
-      "notes": "Gray.",
-      "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/471809/item/usgoods_05_471809_3x4.jpg"
+      "notes": "03 Gray (the light heather gray).",
+      "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/471809/item/usgoods_03_471809_3x4.jpg"
     },
     {
       "name": "Kicker KS speaker kit, front and rear doors",
