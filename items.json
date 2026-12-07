@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "items": [
     {
       "name": "Morakniv Companion fixed-blade knife",
@@ -381,16 +381,111 @@
       "category": "Clothes",
       "price": "$59.90 each",
       "sort": 59.9,
-      "size": "M, Regular length, with the free inseam alteration set to 30\"",
+      "size": "S, Regular length, with the free inseam alteration set to 30\"",
       "buy": [
         {
           "label": "Uniqlo",
-          "url": "https://www.uniqlo.com/us/en/products/E487220-000/00"
+          "url": "https://www.uniqlo.com/us/en/products/E487220-000/00?colorDisplayCode=38"
         }
       ],
       "inPerson": "Uniqlo",
-      "notes": "One each: 09 Black, 08 Dark Gray, 38 Dark Brown. The 30\" inseam matters. The alteration shows as $0.00, and altered pants take about a week to ship.",
+      "notes": "38 Dark Brown. I already have the dark gray. The 30\" inseam matters. The alteration shows as $0.00, and altered pants take about a week to ship.",
       "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/487220/item/usgoods_38_487220_3x4.jpg"
+    },
+    {
+      "name": "Uniqlo Pleated Wide Pants",
+      "category": "Clothes",
+      "price": "$49.90 each",
+      "sort": 49.9,
+      "size": "S, with the free inseam alteration set to 30\"",
+      "buy": [
+        {
+          "label": "Uniqlo",
+          "url": "https://www.uniqlo.com/us/en/products/E462197-000/00"
+        }
+      ],
+      "inPerson": "Uniqlo",
+      "notes": "One each: 69 Navy, 09 Black, 38 Dark Brown.",
+      "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/462197/item/usgoods_38_462197_3x4.jpg"
+    },
+    {
+      "name": "Uniqlo Barrel Pants",
+      "category": "Clothes",
+      "price": "$49.90",
+      "sort": 49.9,
+      "size": "M",
+      "buy": [
+        {
+          "label": "Uniqlo",
+          "url": "https://www.uniqlo.com/us/en/products/E484875-000/00?colorDisplayCode=34"
+        }
+      ],
+      "inPerson": "Uniqlo",
+      "sale": {
+        "text": "Limited-time price through 12/10 (regular price is higher)",
+        "until": "2026-12-10",
+        "deal": true
+      },
+      "notes": "34 Brown.",
+      "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484875/item/usgoods_34_484875_3x4.jpg"
+    },
+    {
+      "name": "Uniqlo Jersey Barrel Pants",
+      "category": "Clothes",
+      "price": "$49.90",
+      "sort": 49.9,
+      "size": "M (women's sizing)",
+      "buy": [
+        {
+          "label": "Uniqlo",
+          "url": "https://www.uniqlo.com/us/en/products/E475344-000/00?colorDisplayCode=39"
+        }
+      ],
+      "inPerson": "Uniqlo",
+      "sale": {
+        "text": "Limited-time price through 12/10 (regular price is higher)",
+        "until": "2026-12-10",
+        "deal": true
+      },
+      "notes": "39 Dark Brown. Listed under women's, but it's unisex.",
+      "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/475344/item/usgoods_39_475344_3x4.jpg"
+    },
+    {
+      "name": "Uniqlo Jersey Easy Work Pants",
+      "category": "Clothes",
+      "price": "$49.90",
+      "sort": 49.9,
+      "size": "M",
+      "buy": [
+        {
+          "label": "Uniqlo",
+          "url": "https://www.uniqlo.com/us/en/products/E488739-000/00?colorDisplayCode=69"
+        }
+      ],
+      "inPerson": "Uniqlo",
+      "notes": "69 Navy. An off-white one too if a store has it.",
+      "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/488739/item/usgoods_69_488739_3x4.jpg"
+    },
+    {
+      "name": "Uniqlo Wide Sweatpants",
+      "category": "Clothes",
+      "price": "$39.90",
+      "sort": 39.9,
+      "size": "M",
+      "buy": [
+        {
+          "label": "Uniqlo",
+          "url": "https://www.uniqlo.com/us/en/products/E471809-000/00"
+        }
+      ],
+      "inPerson": "Uniqlo",
+      "sale": {
+        "text": "Limited-time price through 12/10 (regular price is higher)",
+        "until": "2026-12-10",
+        "deal": true
+      },
+      "notes": "Gray.",
+      "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/471809/item/usgoods_05_471809_3x4.jpg"
     },
     {
       "name": "Kicker KS speaker kit, front and rear doors",
