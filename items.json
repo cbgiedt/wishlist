@@ -38,8 +38,8 @@
     {
       "name": "Duracell 5000L Tri-Powered Lantern",
       "category": "Camping",
-      "price": "$23.99 in the warehouse (regular $34.99)",
-      "sort": 23.99,
+      "price": "$34.99",
+      "sort": 34.99,
       "buy": [
         {
           "label": "Costco",
@@ -47,13 +47,7 @@
         }
       ],
       "inPerson": "Costco",
-      "sale": {
-        "text": "In-warehouse deal. Costco does not post an end date.",
-        "until": "2026-11-30",
-        "deal": true,
-        "hideEnd": true
-      },
-      "notes": "Solar + USB-C rechargeable, D-battery backup. Online it is $34.99 and often out of stock, so buy it in the warehouse.",
+      "notes": "Solar + USB-C rechargeable, D-battery backup. Often out of stock online, so check the warehouse.",
       "photo": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:91596126-ddd7-46f8-91b5-885aa10ab54a/as/4000432481-847__1.avif"
     },
     {
@@ -151,8 +145,8 @@
     {
       "name": "Spyderco Tenacious pocket knife",
       "category": "Camping",
-      "price": "~$54",
-      "sort": 54,
+      "price": "$85 list, often less",
+      "sort": 85,
       "buy": [
         {
           "label": "Amazon",
@@ -162,11 +156,6 @@
       "inPerson": "Bass Pro (check stock)",
       "used": {
         "text": "Used is fine"
-      },
-      "sale": {
-        "text": "Black Friday price on Amazon (list $85)",
-        "until": "2026-11-30",
-        "deal": true
       },
       "notes": "Plain edge, not serrated",
       "photo": "https://m.media-amazon.com/images/I/51RwmFLGe8L._AC_SL1200_.jpg"
@@ -202,11 +191,7 @@
       "used": {
         "text": "Used is fine"
       },
-      "sale": {
-        "text": "Was $59.99 in October, worth grabbing under $65",
-        "until": "2026-11-30"
-      },
-      "notes": "Any color, either zipper side",
+      "notes": "Any color, either zipper side. Worth grabbing if it drops under $65.",
       "ideas": "a sleeping bag liner or camp pillow",
       "photo": "https://m.media-amazon.com/images/I/61TFXt2pnxL._AC_SL1500_.jpg"
     },
@@ -279,8 +264,8 @@
     {
       "name": "Levi's 568 Loose Straight jeans, \"Until Its Dust\" dark wash",
       "category": "Clothes",
-      "price": "$65.98, about $39.59 after the extra 40% off at checkout",
-      "sort": 39.59,
+      "price": "$110 list, often on sale",
+      "sort": 110,
       "size": "32 x 30 (tried on, fits)",
       "buy": [
         {
@@ -289,12 +274,6 @@
         }
       ],
       "inPerson": "Levi's store in Tempe",
-      "sale": {
-        "text": "Black Friday: was $110. Final sale, no returns.",
-        "until": "2026-11-30",
-        "deal": true,
-        "hideEnd": true
-      },
       "notes": "A lighter wash is welcome too. Darker, neutral, earthy colors are my thing.",
       "photo": "https://lscoglobal.scene7.com/is/image/lscoglobal/MB_29037-0147_GLO_CM_DA"
     },
@@ -311,12 +290,6 @@
         }
       ],
       "inPerson": "Uniqlo",
-      "sale": {
-        "text": "Marked sale at Uniqlo",
-        "until": "2026-11-30",
-        "deal": true,
-        "hideEnd": true
-      },
       "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/486078/item/usgoods_39_486078_3x4.jpg"
     },
     {
@@ -332,18 +305,13 @@
         }
       ],
       "inPerson": "Uniqlo",
-      "sale": {
-        "text": "Limited-time price through 11/26",
-        "until": "2026-11-26",
-        "deal": true
-      },
       "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/487939/item/usgoods_38_487939_3x4.jpg"
     },
     {
       "name": "Uniqlo Supima Cotton T-Shirt",
       "category": "Clothes",
-      "price": "$19.90 each",
-      "sort": 19.9,
+      "price": "$24.90 each",
+      "sort": 24.9,
       "size": "M",
       "buy": [
         {
@@ -352,11 +320,6 @@
         }
       ],
       "inPerson": "Uniqlo",
-      "sale": {
-        "text": "Limited-time price through 11/26 (was $24.90)",
-        "until": "2026-11-26",
-        "deal": true
-      },
       "notes": "One each: 09 Black, 00 White, 17 Red, 58 Dark Green, 66 Blue.",
       "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/455365/item/usgoods_09_455365_3x4.jpg"
     },
@@ -565,40 +528,28 @@
     {
       "name": "Hourleey pressure washer hose, 50 ft",
       "category": "Garage",
-      "price": "$28.49",
-      "sort": 28.49,
+      "price": "$35.99",
+      "sort": 35.99,
       "buy": [
         {
           "label": "Amazon",
           "url": "https://www.amazon.com/dp/B0DSF7DJ54"
         }
       ],
-      "sale": {
-        "text": "Cyber Monday deal: $28.49 (was $35.99)",
-        "until": "2026-12-01",
-        "deal": true,
-        "hideEnd": true
-      },
       "notes": "50 ft, 3600 PSI, 1/4\" quick connect.",
       "photo": "https://m.media-amazon.com/images/I/81RDtKVQhlL._AC_SL1500_.jpg"
     },
     {
       "name": "Braun Series 9 replacement shaver head (92B, black)",
       "category": "Personal care",
-      "price": "$23.99",
-      "sort": 23.99,
+      "price": "$29.99",
+      "sort": 29.99,
       "buy": [
         {
           "label": "Amazon",
           "url": "https://www.amazon.com/dp/B0HHRTFP8M"
         }
       ],
-      "sale": {
-        "text": "Cyber Monday deal: $23.99 (was $29.99)",
-        "until": "2026-12-01",
-        "deal": true,
-        "hideEnd": true
-      },
       "notes": "For my Braun Series 9 shaver. This listing is the compatible 92B black foil and cutter, 1 pack.",
       "photo": "https://m.media-amazon.com/images/I/71LhXY+CDfL._SL1254_.jpg"
     },
