@@ -328,7 +328,7 @@
       "category": "Clothes",
       "price": "$59.90 each",
       "sort": 59.9,
-      "size": "S, Regular length, with the free inseam alteration set to 30\"",
+      "size": "S",
       "buy": [
         {
           "label": "Uniqlo",
@@ -336,7 +336,7 @@
         }
       ],
       "inPerson": "Uniqlo",
-      "notes": "One each: 38 Dark Brown, 09 Black. I already have the dark gray. The 30\" inseam matters. The alteration shows as $0.00, and altered pants take about a week to ship.",
+      "notes": "One each: 38 Dark Brown, 09 Black. I already have the dark gray.",
       "photo": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/487220/item/usgoods_38_487220_3x4.jpg"
     },
     {
@@ -344,7 +344,7 @@
       "category": "Clothes",
       "price": "$49.90 each",
       "sort": 49.9,
-      "size": "S, with the free inseam alteration set to 30\"",
+      "size": "S",
       "buy": [
         {
           "label": "Uniqlo",
